@@ -5,7 +5,7 @@ from sklearn.datasets import fetch_openml
 from sklearn.model_selection import train_test_split
 from sklearn.neural_network import MLPClassifier
 
-MODEL_FILE = "modele_ia.joblib"
+MODEL_FILE = "models/modele_ia.joblib"
 
 if os.path.exists(MODEL_FILE):
     
