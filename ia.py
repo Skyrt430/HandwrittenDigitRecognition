@@ -31,3 +31,5 @@ else:
     print("==> MODEL TRAINED ")
     
     print(f"  - Accuracy: {model.score(X_test, y_test) * 100:.2f}%")
+    
+print("==> OPENING TKINTER APP ")
